@@ -73,18 +73,18 @@
             //                    | GUI | LWR | SPC |   | ENT | RSE  | ALT |
 
             bindings = <
-&kp LG(LC(LA(F1)))  &kp Q                 &kp W                     &kp E                       &kp R                  &kp T        &kp Y        &kp U                          &kp I                        &kp O                      &kp P                          &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &HomeRow_Left LWIN A  &HomeRow_Left LEFT_ALT S  &HomeRow_Left LEFT_SHIFT D  &HomeRow_Left LCTRL F  &kp G        &kp H        &HomeRow_Right LEFT_CONTROL J  &HomeRow_Right LEFT_SHIFT K  &HomeRow_Right LEFT_ALT L  &HomeRow_Right LWIN SEMICOLON  &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &kp Z                 &kp X                     &kp C                       &kp V                  &kp B        &kp N        &kp M                          &kp COMMA                    &kp DOT                    &kp FSLH                       &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &kp Q                 &kp W                     &kp E                       &kp R                  &kp T        &kp Y        &kp U                          &kp I                        &kp O                      &kp P                          &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &HomeRow_Left LWIN A  &HomeRow_Left LEFT_ALT S  &HomeRow_Left LEFT_SHIFT D  &HomeRow_Left LCTRL F  &kp G        &kp H        &HomeRow_Right LEFT_CONTROL J  &HomeRow_Right LEFT_SHIFT K  &HomeRow_Right LEFT_ALT L  &HomeRow_Right LWIN SEMICOLON  &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &kp Z                 &kp X                     &kp C                       &kp V                  &kp B        &kp N        &kp M                          &kp COMMA                    &kp DOT                    &kp FSLH                       &kp LG(LS(LA(F6)))
                                                        &lt 1 ESCAPE                &lt 2 SPACE            &lt 3 TAB    &lt 4 ENTER  &lt 5 BACKSPACE                &lt 6 DELETE
             >;
         };
 
         Media {
             bindings = <
-&kp LG(LC(LA(F1)))  &kp Q  &kp W  &kp E   &kp R   &kp T     &kp C_BRIGHTNESS_INC  &kp C_PLAY_PAUSE  &kp C_REWIND  &kp C_FF      &none         &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp A  &kp S  &kp D   &kp F   &kp G     &kp C_BRIGHTNESS_DEC  &kp C_MUTE        &kp C_VOL_DN  &kp C_VOL_UP  &none         &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &kp Z  &kp X  &kp C   &kp V   &kp B     &bt BT_CLR            &bt BT_SEL 0      &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &kp Q  &kp W  &kp E   &kp R   &kp T     &kp C_BRIGHTNESS_INC  &kp C_PLAY_PAUSE  &kp C_REWIND  &kp C_FF      &none         &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp A  &kp S  &kp D   &kp F   &kp G     &kp C_BRIGHTNESS_DEC  &kp C_MUTE        &kp C_VOL_DN  &kp C_VOL_UP  &none         &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &kp Z  &kp X  &kp C   &kp V   &kp B     &bt BT_CLR            &bt BT_SEL 0      &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &kp LG(LS(LA(F6)))
                       &trans  &trans  &trans    &kp ENTER             &kp BACKSPACE     &kp DELETE
             >;
         };
@@ -97,18 +97,18 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp LG(LC(LA(F1)))  &none         &none         &none           &none             &none        &kp LC(Y)  &kp HOME       &kp PAGE_DOWN  &kp PAGE_UP  &kp END    &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &none        &none      &kp LEFT       &kp DOWN       &kp UP       &kp RIGHT  &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &kp LC(Z)     &kp LC(X)     &kp LC(C)       &kp LC(V)         &kp LC(Y)    &none      &none          &none          &none        &none      &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &none         &none         &none           &none             &none        &kp LC(Y)  &kp HOME       &kp PAGE_DOWN  &kp PAGE_UP  &kp END    &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &none        &none      &kp LEFT       &kp DOWN       &kp UP       &kp RIGHT  &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &kp LC(Z)     &kp LC(X)     &kp LC(C)       &kp LC(V)         &kp LC(Y)    &none      &none          &none          &none        &none      &kp LG(LS(LA(F6)))
                                    &trans          &trans            &trans       &kp ENTER  &kp BACKSPACE  &kp DEL
             >;
         };
 
         Number {
             bindings = <
-&kp LG(LC(LA(F1)))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3    &kp NUMBER_4      &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp EQUAL       &kp ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS      &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &none         &none         &none           &none             &none           &kp SLASH     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp MINUS     &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3    &kp NUMBER_4      &kp NUMBER_5    &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0  &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp LEFT_WIN  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &kp EQUAL       &kp ASTERISK  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp PLUS      &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &none         &none         &none           &none             &none           &kp SLASH     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp MINUS     &kp LG(LS(LA(F6)))
                                    &trans          &trans            &trans          &kp COMMA     &kp NUMBER_0  &kp PERIOD
             >;
         };
@@ -121,36 +121,36 @@
             //                    | GUI |     | SPC |   | ENT |     | ALT |
 
             bindings = <
-&kp LG(LC(LA(F1)))  &kp EXCL      &kp AT        &kp HASH        &kp DLLR   &kp PRCNT        &kp CARET          &kp AMPS        &kp ASTRK  &kp LPAR          &kp RPAR           &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LCTRL  &kp BACKSLASH    &kp SQT            &kp MINUS       &kp PLUS   &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &none         &none         &none           &kp TILDE  &kp PIPE         &kp DOUBLE_QUOTES  &kp UNDERSCORE  &kp EQUAL  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &kp EXCL      &kp AT        &kp HASH        &kp DLLR   &kp PRCNT        &kp CARET          &kp AMPS        &kp ASTRK  &kp LPAR          &kp RPAR           &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LCTRL  &kp BACKSLASH    &kp SQT            &kp MINUS       &kp PLUS   &kp LEFT_BRACE    &kp RIGHT_BRACE    &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &none         &none         &none           &kp TILDE  &kp PIPE         &kp DOUBLE_QUOTES  &kp UNDERSCORE  &kp EQUAL  &kp LEFT_BRACKET  &kp RIGHT_BRACKET  &kp LG(LS(LA(F6)))
                                    &kp ESCAPE      &kp SPACE  &kp TAB          &trans             &trans          &trans
             >;
         };
 
         Program_Navigation {
             bindings = <
-&kp LG(LC(LA(F1)))  &trans  &trans  &trans      &trans     &trans     &kp LS(F19)      &kp LS(F13)      &kp LG(LC(J))    &kp LG(LC(K))    &kp LS(F14)      &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &trans  &trans  &trans      &trans     &trans     &kp LS(LC(F13))  &kp LS(F15)      &kp LS(F16)      &kp LS(F17)      &kp LS(F18)      &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &trans  &trans  &trans      &trans     &trans     &kp LS(LC(F14))  &kp LS(LC(F15))  &kp LS(LC(F16))  &kp LS(LC(F17))  &kp LS(LC(F18))  &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &trans  &trans  &trans      &trans     &trans     &kp LS(F19)      &kp LS(F13)      &kp LG(LC(J))    &kp LG(LC(K))    &kp LS(F14)      &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &trans  &trans  &trans      &trans     &trans     &kp LS(LC(F13))  &kp LS(F15)      &kp LS(F16)      &kp LS(F17)      &kp LS(F18)      &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &trans  &trans  &trans      &trans     &trans     &kp LS(LC(F14))  &kp LS(LC(F15))  &kp LS(LC(F16))  &kp LS(LC(F17))  &kp LS(LC(F18))  &kp LG(LS(LA(F6)))
                         &kp ESCAPE  &kp SPACE  &kp TAB    &trans           &trans           &trans
             >;
         };
 
         Fun {
             bindings = <
-&kp LG(LC(LA(F1)))  &none         &none         &none           &none             &none      &kp PRINTSCREEN  &kp F7  &kp F8  &kp F9  &kp F12  &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &none      &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11  &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &none         &none         &none           &none             &none      &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F10  &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &none         &none         &none           &none             &none      &kp PRINTSCREEN  &kp F7  &kp F8  &kp F9  &kp F12  &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp LEFT_GUI  &kp LEFT_ALT  &kp LEFT_SHIFT  &kp LEFT_CONTROL  &none      &kp SCROLLLOCK   &kp F4  &kp F5  &kp F6  &kp F11  &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &none         &none         &none           &none             &none      &kp PAUSE_BREAK  &kp F1  &kp F2  &kp F3  &kp F10  &kp LG(LS(LA(F6)))
                                    &kp ESCAPE      &kp SPACE         &kp TAB    &trans           &trans  &trans
             >;
         };
 
         Basic_Gaming {
             bindings = <
-&kp LG(LC(LA(F1)))  &kp ESCAPE        &kp Q  &kp W         &kp E      &kp R           &kp Y  &kp U           &kp UP          &kp O            &kp P          &kp LG(LC(LA(F4)))
-&kp LG(LC(LA(F2)))  &kp LEFT_SHIFT    &kp A  &kp S         &kp D      &kp F           &kp H  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp SEMICOLON  &kp LG(LC(LA(F5)))
-&kp LG(LC(LA(F3)))  &kp LEFT_CONTROL  &kp Z  &kp X         &kp C      &kp V           &kp N  &kp M           &kp COMMA       &kp DOT          &kp FSLH       &kp LG(LC(LA(F6)))
+&kp LG(LS(LA(F1)))  &kp ESCAPE        &kp Q  &kp W         &kp E      &kp R           &kp Y  &kp U           &kp UP          &kp O            &kp P          &kp LG(LS(LA(F4)))
+&kp LG(LS(LA(F2)))  &kp LEFT_SHIFT    &kp A  &kp S         &kp D      &kp F           &kp H  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp SEMICOLON  &kp LG(LS(LA(F5)))
+&kp LG(LS(LA(F3)))  &kp LEFT_CONTROL  &kp Z  &kp X         &kp C      &kp V           &kp N  &kp M           &kp COMMA       &kp DOT          &kp FSLH       &kp LG(LS(LA(F6)))
                                 &kp NUMBER_1  &kp SPACE  &kp NUMBER_2    &kp B  &kp G           &kp B
             >;
         };
